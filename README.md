@@ -7,5 +7,5 @@ Target:     Demonstration's Apps Script Parent Portal (/exec URL)
 
     npm install -g vercel
     vercel login
-    cd demonstration-redirect
+    cd demonstration-parent-redirect
     vercel --prod --name demonstration-parent
